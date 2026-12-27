@@ -109,7 +109,7 @@ com.learning.blog
    ```properties
    spring.datasource.url=jdbc:postgresql://localhost:5432/blog
    spring.datasource.username=postgres
-   spring.datasource.password=0000
+   spring.datasource.password=YOUR_DATABASE_PASSWORD
    spring.jpa.hibernate.ddl-auto=update
    ```
 
@@ -134,3 +134,7 @@ Full Stack Java Developer | Spring Boot • React • PostgreSQL
 ---
 
 ⭐ If you like this project, consider giving it a **star** on GitHub!
+
+---
+
+**Mohan Lal** · [Portfolio](https://mhnuk2007.tech/) · [LinkedIn](https://www.linkedin.com/in/mhnuk2007/)
